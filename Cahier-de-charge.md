@@ -7,7 +7,7 @@
 Monsieur Gaston Gourmet, passionné de cuisine depuis toujours, est le chef Cuisto et le propriétaire du restaurant « La Bonne Fourchette » établit en plein cœur de la ville de Lyon en France.  
 Avec son équipe, il propose à ses clients une expérience culinaire, mettant à l’honneur des plats traditionnels, le tout dans une ambiance calme et rustique.
 
-## Présentation du projet :#** **# Présentation du projet :
+## Présentation du projet :
 
 Monsieur Gaston Gourmet rencontre des difficultés dans la gestion des tables de son restaurant. En effet, celui-ci, étant également responsable des activités en cuisine, cette double responsabilité rend complexe la coordination entre l’accueil des clients, la gestion des réservations et l’organisation des tables. En conséquence, il consacre davantage de temps à placer les convives qu’à se consacrer à ses tâches culinaires.
 Monsieur Gaston Gourmet, souhaiterait donc disposer d’un système simple et efficace permettant de faciliter la gestion des tables et des réservations, afin d’optimiser son temps et de mieux se concentrer sur son cœur de métier en cuisine.
