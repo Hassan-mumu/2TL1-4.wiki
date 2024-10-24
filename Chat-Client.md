@@ -1,1 +1,1 @@
-https://chatgpt.com/g/g-585opNehi-dev-2-chef-gaston-gourmet/c/670e3391-5c4c-8011-9821-86fc5b9bf688
+https://chatgpt.com/share/670fd1f3-97e8-8011-bb4d-592252a83046
