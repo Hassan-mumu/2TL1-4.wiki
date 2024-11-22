@@ -16,7 +16,7 @@ Plus sérieusement, je pense que nous avons déjà identifié et corrigé les as
 
 Personnellement, ce travail de groupe est une expérience très positive. Dès le début, personne ne s’est senti laissé de côté, et tout le monde a été motivé. Cette dynamique a créé une véritable envie de se surpasser pour être à la hauteur des autres, chacun étant prêt à se donner au maximum  pour le bien du projet.
 
-Lorsque certaines difficultés ont survenues, notamment en ce qui concerne le code, nous avons pu compter les uns sur les autres. C’est un bon point positif car cela a  favorisé l’esprit d'équipe et cette solidarité a également permis à chacun de s'adapter au niveau des autres. 
+Lorsque certaines difficultés sont survenues, notamment en ce qui concerne le code, nous avons pu compter les uns sur les autres. C’est un bon point positif car cela a  favorisé l’esprit d'équipe et cette solidarité a également permis à chacun de s'adapter au niveau des autres. 
 
 De plus, la communication a été franche et honnête : nous avons pu exprimer ouvertement nos avis et apporter des critiques constructives, ce qui a renforcé l'efficacité du travail et facilité l'avancement du projet.
 
